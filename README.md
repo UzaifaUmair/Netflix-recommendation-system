@@ -20,3 +20,7 @@ Movie ratings dataset (not included here because of file size).
 
 ## Author
 Uzaifa Umair
+
+## Future Improvements
+- Add more ways to measure recommendation quality
+- Build a simple web app for recommendations
